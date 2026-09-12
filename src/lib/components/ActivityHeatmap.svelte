@@ -129,18 +129,27 @@
 	.grid-wrap {
 		display: flex;
 		gap: 0.35rem;
-		overflow-x: auto;
 		padding-bottom: 0.25rem;
 	}
 
 	.dow {
 		display: grid;
-		grid-template-rows: repeat(7, 10px);
+		grid-template-rows: repeat(7, 1fr);
 		gap: 2px;
 		font-family: var(--codeFont);
 		font-size: 0.55rem;
 		color: var(--lightGray);
-		padding-top: 0;
+
+		/* On small screens the cells are too short for the letters
+		   to line up with their rows, so drop the labels */
+		@media (max-width: 640px) {
+			display: none;
+		}
+
+		span {
+			line-height: 1;
+			align-self: center;
+		}
 
 		span:nth-child(1) {
 			grid-row: 2;
@@ -153,25 +162,41 @@
 		}
 	}
 
+	/* Fluid: the year always fits the container width. Week columns
+	   share the space and cap at the old 10px cell size on desktop. */
 	.grid {
 		display: flex;
 		gap: 2px;
+		flex: 1;
+		min-width: 0;
 	}
 
 	.week {
+		flex: 1 1 0;
+		min-width: 0;
+		max-width: 10px;
 		display: grid;
-		grid-template-rows: repeat(7, 10px);
+		grid-template-rows: repeat(7, auto);
+		align-content: start;
 		gap: 2px;
 	}
 
 	.cell {
-		width: 10px;
-		height: 10px;
+		/* Square at any width: padding-bottom resolves against the
+		   cell's own width, unlike aspect-ratio in stretched tracks */
+		width: 100%;
+		height: 0;
+		padding-bottom: 100%;
 		display: block;
 		border-radius: 2px;
 		background: rgba(225, 225, 225, 0.08);
 		cursor: crosshair;
-		box-sizing: border-box;
+		box-sizing: content-box;
+
+		/* Tiny cells with a 2px radius read as dots; square them off */
+		@media (max-width: 640px) {
+			border-radius: 1px;
+		}
 
 		&.out {
 			opacity: 0.25;
@@ -232,6 +257,10 @@
 		color: var(--lightGray);
 
 		.cell {
+			width: 10px;
+			height: 10px;
+			padding-bottom: 0;
+			flex-shrink: 0;
 			cursor: default;
 		}
 	}

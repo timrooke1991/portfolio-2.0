@@ -4,16 +4,20 @@
 
 <svelte:head>
 	<title>Tim Rooke | Projects</title>
-	<meta data-key="projects" name="My noteworthy projects" />
+	<meta
+		data-key="description"
+		name="description"
+		content="Side projects: marathon build analysis, a daily football puzzle, LLM-graded manifestos, and a Strava training log."
+	/>
 	<meta property="og:image" content="https://timrooke.co.uk/images/site-image.png" />
 	<meta name="twitter:image" content="https://timrooke.co.uk/images/site-image.png" />
 </svelte:head>
 
 <section class="page-container-center">
-	<h1 class="page-title title-accent">Stuff that I have built</h1>
+	<h1 class="page-title title-accent">Stuff I've built</h1>
 	<p class="intro">
-		Side projects that follow curiosity — marathon training forensics, football graphs, manifesto
-		hindsight, and training logs that sync to a sheet your coach can actually read.
+		Side projects, mostly where running, football, and politics overlap: marathon build analysis, a
+		daily football puzzle, LLM-graded manifestos, and a training log your coach can actually read.
 	</p>
 
 	{#each projectYears as group}

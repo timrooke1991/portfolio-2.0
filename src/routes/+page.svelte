@@ -23,11 +23,10 @@
 	</div>
 
 	<p class="bio">
-		I specialise in product engineering at small and scaleup companies, bringing both
-		<span class="highlight">engineering</span> and
-		<span class="highlight">product management</span> expertise. Always curious and learning -
-		currently exploring the world of
-		<span class="tech-highlight">Svelte</span>.
+		I'm a <span class="highlight">product engineer</span> at small and scaleup companies. I spent four years in
+		<span class="highlight">product management</span> before writing code, and both halves are
+		still in the job. This site is how I'm learning
+		<span class="tech-highlight">Svelte</span> (more on that in <a href="/blog">the blog</a>).
 	</p>
 </section>
 

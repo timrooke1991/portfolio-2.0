@@ -9,7 +9,7 @@
 	<meta
 		data-key="description"
 		name="description"
-		content="Thoughts on learning, coding, and random rambles."
+		content="Writing on software engineering, learning, and running."
 	/>
 	<meta property="og:image" content="https://timrooke.co.uk/images/site-image.png" />
 	<meta name="twitter:image" content="https://timrooke.co.uk/images/site-image.png" />

@@ -18,11 +18,6 @@ export const socials = [
 		href: 'https://www.strava.com/athletes/12160480',
 		name: 'Strava',
 		target: '_blank'
-	},
-	{
-		href: 'mailto:timrooke1991+portfolio.com',
-		name: 'Email',
-		target: '_blank'
 	}
 ];
 
@@ -41,7 +36,7 @@ export const navLinks = [
 	{
 		href: '/projects',
 		name: 'Projects',
-		label: 'Stuff that I have built'
+		label: "Stuff I've built"
 	},
 	{
 		href: '/contact',

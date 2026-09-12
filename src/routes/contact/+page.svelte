@@ -13,9 +13,9 @@
 <section class="page-container-center">
 	<h1 class="page-title title-accent">Where to find me</h1>
 	<p>
-		I'm always excited to connect with like-minded individuals, fellow developers, and anyone
-		passionate about technology, learning or running. Whether you're interested in discussing the
-		software, sharing running tips, or just saying hi, get in touch on the below platforms.
+		LinkedIn is the quickest way to reach me. Always happy to chat about product engineering, side
+		projects, or marathon training. And if you're weighing up a career switch into tech, I've been
+		there (law degree to bootcamp to engineer), so do say hello.
 	</p>
 	<LinkList links={socials} />
 </section>

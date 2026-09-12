@@ -1,16 +1,10 @@
 <script>
 	import LinkList from '$lib/components/LinkList.svelte';
 	import { navLinks, socials } from '$lib/data/links.js';
-	import StravaSeparator from '$lib/components/StravaSeparator.svelte';
-	import { page } from '$app/stores';
-	import { defaultElevation, londonElevation } from '$lib/data/running.js';
-
-	const profile = $derived(
-		$page.url.pathname.startsWith('/about') ? londonElevation : defaultElevation
-	);
+	import LogbookSeparator from '$lib/components/LogbookSeparator.svelte';
 </script>
 
-<StravaSeparator {profile} />
+<LogbookSeparator />
 <footer>
 	<div>
 		<h3 class="title-accent">Where to find me</h3>

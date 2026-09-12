@@ -8,11 +8,11 @@
 
 <section class="page-container-center">
 	<div class="header title-accent">
-		<h1 class="">There's be an issue</h1>
+		<h1 class="">Something went wrong</h1>
 		<BackButton />
 	</div>
 
-	<p>Please try again later.</p>
+	<p>Something on my end, most likely. Give it a minute and try again.</p>
 </section>
 
 <style lang="scss">

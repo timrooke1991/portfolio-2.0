@@ -27,10 +27,10 @@ export const yearBios = {
 		orgHref: 'https://legl.com',
 		role: 'Senior Product Engineer',
 		summary:
-			'Owning full product workstreams from planning through implementation, with AI as default leverage across Engineering, Product, and Design.',
+			'Owning product work end to end, from planning to release, with AI tooling built into every stage of engineering, product, and design work.',
 		highlights: [
 			'Built an MCP server on Cloudflare Workers bridging AI assistants to internal PM tooling',
-			'Piloting and evaluating AI tooling so EPD stays current without the hype treadmill'
+			'Piloting and evaluating AI tooling so the team stays current without the hype treadmill'
 		],
 		stack: ['TypeScript', 'Vue', 'Python', 'LLM', 'MCP'],
 		projects: [
@@ -52,7 +52,7 @@ export const yearBios = {
 		orgHref: 'https://legl.com',
 		role: 'Senior Product Engineer',
 		summary:
-			'Making AI a force multiplier for the company: automation at codebase scale, an internal LLM testing platform, and infrastructure that does not burn money.',
+			'Rolled AI into how the company ships: codebase-scale automation, an internal LLM testing platform, and a cheaper inference setup.',
 		highlights: [
 			'Grew AI-assisted i18n coverage from under 1% to ~45% in eight weeks (~100 PRs)',
 			'Shipped AI bank-statement extraction end to end, processing thousands of documents a week',
@@ -130,7 +130,7 @@ export const yearBios = {
 		org: 'Axis Workshops',
 		role: 'Software Engineer',
 		summary:
-			'Remote full-time on the facilitation platform. A year of rebuilding surfaces clients lived in, while keeping delivery moving.',
+			'Remote full-time on the facilitation platform. A year of rebuilding the screens clients used every day, while keeping delivery moving.',
 		highlights: [
 			'Rebuilt the frontend in React from client feedback, improving satisfaction and day-to-day engagement',
 			'Shipped Creative Matrix with canvas and GreenSock for collaborative, interactive workshops'
@@ -154,7 +154,7 @@ export const yearBios = {
 		org: 'Bili → Axis',
 		role: 'Junior Software Engineer',
 		summary:
-			'Finished the EdTech year at Bili owning real product surfaces, then into Axis Workshops. First paid revenue behind me; next, a SaaS that had to scale.',
+			'Finished the EdTech year at Bili owning real parts of the product (including the ones that made its first revenue), then joined Axis Workshops and a SaaS that had to scale.',
 		highlights: [
 			'Integrated Stripe and launched a premium tier, contributing to Bili’s first revenue',
 			'Built a multilingual WordPress site wired into HubSpot with the marketing team',
@@ -193,7 +193,7 @@ export const yearBios = {
 		org: 'Unruly',
 		role: 'Product Manager',
 		summary:
-			'The product-builder seat was clear by now: stand-ups, stories, roadmaps, and shipping insight tools that sales and clients depended on.',
+			'By now the job was clearly product: stand-ups, stories, roadmaps, and shipping insight tools that sales and clients depended on.',
 		highlights: [
 			'Launched Unruly Custom Audiences MVP (Mar 2015)',
 			'Built survey infrastructure that later reached 400,000+ responses a year',
@@ -206,7 +206,7 @@ export const yearBios = {
 		org: 'Unruly',
 		role: 'Project Manager → Product',
 		summary:
-			'Still delivering client work, but the role was morphing organically into product. A small team, and more of the job was building the thing, not only running the projects around it.',
+			'Still delivering client work, but the role was slowly turning into product. A small team, and more of the job was building the thing, not only running the projects around it.',
 		highlights: [
 			'Took EQ / ShareRank from an Excel-based MVP to an interactive dashboard in 12 months',
 			'Sourced technology partners that cut product cost to Unruly by ~50%',

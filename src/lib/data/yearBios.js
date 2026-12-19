@@ -35,6 +35,11 @@ export const yearBios = {
 		stack: ['TypeScript', 'Vue', 'Python', 'LLM', 'MCP'],
 		projects: [
 			{
+				name: 'Route Ink',
+				href: 'https://route-ink.netlify.app/',
+				meta: 'Side · GPX to artwork'
+			},
+			{
 				name: 'Raceblocks',
 				href: 'https://github.com/timrooke1991/raceblocks',
 				meta: 'Side · Strava block analysis'

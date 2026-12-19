@@ -7,7 +7,7 @@
 	<meta
 		data-key="description"
 		name="description"
-		content="Side projects: marathon build analysis, a daily football puzzle, LLM-graded manifestos, and a Strava training log."
+		content="Side projects: marathon build analysis, a daily football puzzle, LLM-graded manifestos, a Strava training log, and a GPX-to-artwork tool."
 	/>
 	<meta property="og:image" content="https://timrooke.co.uk/images/site-image.png" />
 	<meta name="twitter:image" content="https://timrooke.co.uk/images/site-image.png" />
@@ -17,7 +17,8 @@
 	<h1 class="page-title title-accent">Stuff I've built</h1>
 	<p class="intro">
 		Side projects, mostly where running, football, and politics overlap: marathon build analysis, a
-		daily football puzzle, LLM-graded manifestos, and a training log your coach can actually read.
+		daily football puzzle, LLM-graded manifestos, a training log your coach can actually read, and
+		GPX routes turned into transparent artwork.
 	</p>
 
 	{#each projectYears as group}
@@ -221,5 +222,4 @@
 			transform: translateX(4px);
 		}
 	}
-
 </style>

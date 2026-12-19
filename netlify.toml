@@ -1,5 +1,7 @@
 [build]
-	command = "npm run stats:refresh && npm run build"
+	# Stats JSON is refreshed manually (npm run stats:refresh); the build only
+	# consumes the committed data, so a Strava/GitHub outage can't break deploys.
+	command = "npm run build"
 	publish = "build"
 
 [build.environment]
